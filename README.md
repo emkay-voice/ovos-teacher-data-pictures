@@ -44,6 +44,10 @@ curl -sO https://unicode.org/Public/17.0.0/emoji/emoji-test.txt
 python tools/build.py twemoji-17.0.3/assets/svg emoji-test.txt ovos_teacher_data_pictures/data
 ```
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Teachers](https://github.com/orgs/emkay-voice/discussions/categories/teachers) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-teacher-data-pictures/issues).
+
 ## License
 
 The pictures: **CC BY 4.0** – see [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
