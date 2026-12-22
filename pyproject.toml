@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-teacher-data-pictures"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Pictures for Emkay – about 1,900 small SVG pictures (Twemoji), each with its name, for the teachers and the games: a dog, a red apple, the number three. Offline, 1 MB."
 readme = "README.md"
 license = {text = "CC-BY-4.0"}
@@ -24,6 +24,7 @@ classifiers = [
 Homepage = "https://github.com/emkay-voice/ovos-teacher-data-pictures"
 Issues = "https://github.com/emkay-voice/ovos-teacher-data-pictures/issues"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-teacher-data-pictures/main/icon.png"
 
 [project.entry-points."ovos.teacher.data"]
 pictures = "ovos_teacher_data_pictures:DATA"
