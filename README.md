@@ -1,4 +1,4 @@
-# <img src='https://raw.githubusercontent.com/emkay-voice/design/main/icons/data-pictures.png' card_color='#37474F' width='50' height='50' style='vertical-align:bottom'/> Pictures for Emkay
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-teacher-data-pictures/main/icon.png' card_color='#37474F' width='50' height='50' style='vertical-align:bottom'/> Pictures for Emkay
 
 > **Concept** – an idea being tried out: built, but not yet used day to day.
 
